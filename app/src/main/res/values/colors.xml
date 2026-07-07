@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#1E3A5F</color>
+    <color name="colorPrimaryDark">#142B4B</color>
+    <color name="colorAccent">#FBC02D</color>
+
+    <color name="navy_primary">#1E3A5F</color>
+    <color name="navy_dark">#142B4B</color>
+    <color name="gray_bg">#F2F5F9</color>
+    <color name="text_primary">#333333</color>
+    <color name="text_secondary">#777777</color>
+    <color name="white">#FFFFFF</color>
+    <color name="background">#F2F5F9</color>
+    <color name="red_error">#FF5252</color>
+
+    <!-- Dashboard specific colors -->
+    <color name="navy_header">#1E3A5F</color>
+    <color name="points_card_bg">#2C4B70</color>
+    <color name="gold_accent">#FBC02D</color>
+    <color name="icon_bg_blue">#E3F2FD</color>
+    <color name="icon_bg_green">#E8F5E9</color>
+    <color name="icon_bg_purple">#F3E5F5</color>
+    <color name="icon_bg_red">#FFEBEE</color>
+    <color name="icon_bg_orange">#FFF3E0</color>
+</resources>

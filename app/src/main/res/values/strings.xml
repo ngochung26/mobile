@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Library App</string>
+
+
+    <string-array name="list1">
+        <item>Chọn thể loại sách</item>
+        <item>Công nghệ thông tin</item>
+        <item>Điện tử viễn thông</item>
+        <item>Tạp chí</item>
+        <item>Tiểu thuyết</item>
+        <item>Toán học</item>
+        <item>Kinh tế</item>
+        <item>Kinh doanh</item>
+        <item>Khác</item>
+    </string-array>
+
+</resources>

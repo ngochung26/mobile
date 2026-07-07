@@ -1,0 +1,18 @@
+<resources>
+
+    <!-- Base application theme. Updated to MaterialComponents to support modern UI -->
+    <style name="AppTheme" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <!-- Customize your theme here. -->
+        <item name="colorPrimary">@color/navy_primary</item>
+        <item name="colorPrimaryDark">@color/navy_dark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+
+        <!-- Standard text colors -->
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+
+        <!-- Background color -->
+        <item name="android:windowBackground">@color/gray_bg</item>
+    </style>
+
+</resources>
